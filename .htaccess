@@ -1,0 +1,10 @@
+# Bloquea .git y cualquier archivo que empiece por .git (la web se publica con Git).
+RedirectMatch 404 "/\.git"
+
+# Segunda barrera, por si el servidor no aplica la regla anterior.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule (^|/)\.git - [F,L]
+</IfModule>
+
+ErrorDocument 404 /404.html
