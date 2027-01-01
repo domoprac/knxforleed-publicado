@@ -1,0 +1,81 @@
+# Direcciones de la web antigua (Joomla) -> web nueva. Solo actúa sobre las que terminan en .html
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Las páginas nuevas no se tocan (evita bucles)
+  RewriteRule (^|/)index\.html$ - [L]
+
+  # Blog
+  RewriteRule ^es/nosotros/blog/.*herramienta.*\.html/?$ /es/blog/knx-herramienta-tecnica-estrategias-leed/ [R=301,L,QSD,NC]
+  RewriteRule ^es/nosotros/blog.*\.html/?$ /es/blog/ [R=301,L,QSD,NC]
+  RewriteRule ^en/about-us/blog/.*technical-tool.*\.html/?$ /en/blog/knx-technical-tool-leed-strategies/ [R=301,L,QSD,NC]
+  RewriteRule ^en/about-us/blog.*\.html/?$ /en/blog/ [R=301,L,QSD,NC]
+
+  # Proyectos
+  RewriteRule ^es/.*leed-platinum/25-.*\.html/?$ /es/proyectos/the-crystal/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*princess-noura.*\.html/?$ /es/proyectos/princess-noura-university/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*asia-square.*\.html/?$ /es/proyectos/asia-square/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*gama-corporation.*\.html/?$ /es/proyectos/gama-hq/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*proyectos.*\.html/?$ /es/proyectos/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*the-crystal.*\.html/?$ /en/projects/the-crystal/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*princess-noura.*\.html/?$ /en/projects/princess-noura-university/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*asia-square.*\.html/?$ /en/projects/asia-square/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*gama-corporation.*\.html/?$ /en/projects/gama-hq/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*projects.*\.html/?$ /en/projects/ [R=301,L,QSD,NC]
+
+  # Estrategias
+  RewriteRule ^es/.*sustainable-sites.*\.html/?$ /es/estrategias/sustainable-sites/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*water-efficiency.*\.html/?$ /es/estrategias/water-efficiency/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*energy-(and-)?atmosphere.*\.html/?$ /es/estrategias/energy-atmosphere/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*materials-(and-)?resources.*\.html/?$ /es/estrategias/materials-resources/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*indoor-environmental-quality.*\.html/?$ /es/estrategias/indoor-environmental-quality/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*estrategias-leed.*\.html/?$ /es/estrategias/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*sustainable-sites.*\.html/?$ /en/strategies/sustainable-sites/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*water-efficiency.*\.html/?$ /en/strategies/water-efficiency/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*energy-atmosphere.*\.html/?$ /en/strategies/energy-atmosphere/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*materials-resources.*\.html/?$ /en/strategies/materials-resources/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*indoor-environmental-quality.*\.html/?$ /en/strategies/indoor-environmental-quality/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*leed-strategies.*\.html/?$ /en/strategies/ [R=301,L,QSD,NC]
+
+  # Productos
+  RewriteRule ^es/.*controladores-de-estancias.*\.html/?$ /es/productos/controladores-de-estancias/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*actuadores-de-luces.*\.html/?$ /es/productos/actuadores-de-luces/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*sensores-de-presencia.*\.html/?$ /es/productos/sensores-de-presencia-y-luminosidad/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*actuadores-de-persianas.*\.html/?$ /es/productos/actuadores-de-persianas/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*estaci.*n-meteorol.*\.html/?$ /es/productos/estacion-meteorologica/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*productos.*\.html/?$ /es/productos/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*light-actuators.*\.html/?$ /en/products/light-actuators/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*room-controllers.*\.html/?$ /en/products/room-controllers/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*brightness-sensors.*\.html/?$ /en/products/presence-and-brightness-sensors/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*shutter-actuators.*\.html/?$ /en/products/shutter-actuators/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*weather-station.*\.html/?$ /en/products/weather-station/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*products.*\.html/?$ /en/products/ [R=301,L,QSD,NC]
+
+  # Soluciones
+  RewriteRule ^es/.*sistema-de-iluminaci.*\.html/?$ /es/soluciones/iluminacion/ [R=301,L,QSD,NC]
+  RewriteRule ^es/.*control-de-persianas.*\.html/?$ /es/soluciones/persianas/ [R=301,L,QSD,NC]
+  RewriteRule ^es/soluciones.*\.html/?$ /es/soluciones/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*lighting-system.*\.html/?$ /en/solutions/lighting/ [R=301,L,QSD,NC]
+  RewriteRule ^en/.*blind-shutter.*\.html/?$ /en/solutions/blinds/ [R=301,L,QSD,NC]
+  RewriteRule ^en/solutions.*\.html/?$ /en/solutions/ [R=301,L,QSD,NC]
+
+  # Resto
+  RewriteRule ^es/nosotros/.*\.html/?$ /es/nosotros/ [R=301,L,QSD,NC]
+  RewriteRule ^es/pol.*tica-de-privacidad\.html/?$ /es/privacidad/ [R=301,L,QSD,NC]
+  RewriteRule ^es/mapa-del-sitio\.html/?$ /es/mapa-del-sitio/ [R=301,L,QSD,NC]
+  RewriteRule ^en/about-us/.*\.html/?$ /en/about/ [R=301,L,QSD,NC]
+  RewriteRule ^en/privacy-policy\.html/?$ /en/privacy/ [R=301,L,QSD,NC]
+  RewriteRule ^en/site-map\.html/?$ /en/site-map/ [R=301,L,QSD,NC]
+  RewriteRule ^index\.php/?(.*)$ / [R=301,L,QSD,NC]
+</IfModule>
+
+# Bloquea .git y cualquier archivo que empiece por .git (la web se publica con Git).
+RedirectMatch 404 "/\.git"
+
+# Segunda barrera, por si el servidor no aplica la regla anterior.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule (^|/)\.git - [F,L]
+</IfModule>
+
+ErrorDocument 404 /404.html
