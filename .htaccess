@@ -6,6 +6,7 @@
   RewriteRule (^|/)index\.html$ - [L]
 
   # Blog
+  RewriteRule ^es/nosotros/blog/.*sinergia.*\.html/?$ /es/blog/knx-for-leed-sinergia-perfecta/ [R=301,L,QSD,NC]
   RewriteRule ^es/nosotros/blog/.*herramienta.*\.html/?$ /es/blog/knx-herramienta-tecnica-estrategias-leed/ [R=301,L,QSD,NC]
   RewriteRule ^es/nosotros/blog.*\.html/?$ /es/blog/ [R=301,L,QSD,NC]
   RewriteRule ^en/about-us/blog/.*technical-tool.*\.html/?$ /en/blog/knx-technical-tool-leed-strategies/ [R=301,L,QSD,NC]
